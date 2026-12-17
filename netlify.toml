@@ -1,0 +1,10 @@
+# DeepReading 화성 미션 컨트롤 Netlify 독립 빌드 및 SPA 라우팅 설정
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA 하위 경로 직접 접속·새로고침 시 404 방지
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
